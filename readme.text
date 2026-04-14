@@ -1,6 +1,12 @@
-# 🧭 MAPA DE SITIO – Proyecto Serendipia
-
+MAPA DE SITIO – Proyecto Serendipia
 Este documento describe la estructura del sitio web desarrollado para la entrega final de Desarrollo Web.
+---
+
+LINKS:
+
+- GitHub PAGES: https://marbaza96.github.io/EntregaFinalDW-MarcelaBalladares/
+
+- Link Web en InfinityFree: https://serendipia.free.nf/
 
 ---
 
@@ -55,6 +61,7 @@ Incluye:
 - Banner principal / Menú de navegación
 - Filtros (acordión de Bootstrap)
 - Cards de producto con imagen, descripción y acción de "Ver producto" (*ver aclaraciones)
+- Sección de productos destacados con videos enlazados desde YouTube mediante iframe 
 - Footer
 ---
 
@@ -115,5 +122,3 @@ como solución al "before") ya que estas sobreescribían las clases creadas por 
 3. En el archivo mixins.scss se utilizo "&" para agregar psudoclases tipo hover y active, ya que varios botones utilizan este mixin y así ahorra código en pages. 
 
 4. Se utilizo "TinyPNG" para optimización máxima de las imágenes en cuestión de tamaños y calidad.
-
-5. Los videos fueron subidos a YouTube y enlazados con un iframe.
